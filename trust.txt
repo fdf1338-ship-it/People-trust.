@@ -1,0 +1,62 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>People Trust</title>
+  <style>
+    body { 
+      font-family: Helvetica, sans-serif; 
+      text-align: center; 
+      margin: 60px; 
+      background: #f8f9fa;
+    }
+    h2 { color: #002147; }
+    input { 
+      margin: 10px; 
+      padding: 12px; 
+      width: 300px; 
+      border: 1px solid #ccc; 
+      border-radius: 8px; 
+      font-size: 16px; 
+    }
+    button { 
+      background-color: #0066cc; 
+      color: white; 
+      border: none; 
+      padding: 14px 32px; 
+      font-size: 18px; 
+      border-radius: 8px; 
+      cursor: pointer; 
+    }
+    button:hover { background-color: #0052a3; }
+    .footer { margin-top: 50px; font-size: 12px; color: #666; }
+  </style>
+</head>
+<body>
+  <h2>People Trust</h2>
+  <p>Enter your email:</p>
+  <input placeholder="you@peopletrust.com" type="email">
+  <p>Create your passcode:</p>
+  <input type="password">
+  <br><br>
+  <button>Sign me up</button>
+
+  <div class="footer">
+    ©️ 2026 People Trust Bank. All rights reserved.<br>
+    Your money is safe and secure.
+  </div>
+
+  <script>
+    document.querySelector('button').onclick = () => {
+      let email = document.querySelector('input[type=email]').value;
+      let pass = document.querySelector('input[type=password]').value;
+      if (email && pass) {
+        alert('Account created. Welcome to People Trust.');
+      } else {
+        alert('Please fill both fields.');
+      }
+    }
+  </script>
+</body>
+</html>
+```
